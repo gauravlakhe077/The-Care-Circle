@@ -1,6 +1,0 @@
-{
-  "name": "CareCircle",
-  "description": "Independent living care coordination app connecting older adults, family, trusted neighbors, and healthcare professionals with explicit task acceptance and revocable consent.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
